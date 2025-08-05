@@ -1,0 +1,318 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>कड़क || Book Now</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link class="bg-transparent" rel="shortcut icon" href="img/logo.jpg" >
+<style>
+
+    .greeting {
+    text-align: center;
+    margin: 50px auto;
+    max-width: 600px;
+    padding: 20px;
+    border: 2px solid #007BFF;
+    border-radius: 10px;
+    background-color: #f4f4f4;
+    color: #333;
+    font-family: Arial, sans-serif;
+  }
+
+  .greeting h1 {
+    font-size: 2em;
+    color: #007BFF;
+    margin-bottom: 10px;
+  }
+
+  .greeting p {
+    font-size: 1.2em;
+    margin: 10px 0;
+  }
+
+  .greeting strong {
+    color: #ff5722;
+  }
+
+  </style>
+  </head>
+  <body>
+
+
+
+    <div class=" container  mx-auto my-auto">
+        
+<!-- Outer start  -->
+
+<!-- Header start  -->
+        <div class="row " >
+            <div class="col-sm-2 py-2">
+                <img src="img/logo.jpg" style="border-radius: 5px 5px 5px 5px ;" height="50px" width="100px" alt="">
+        
+                    
+            </div>
+            <div class="col-sm-7 py-2">
+        
+                <div class=" d-flex bg-white  rounded-pill " >
+                    <input type="text" placeholder="  Search for your Event" class=" form-control" style="border-radius: 20px 0px 0px 20px; border-color: rgb(155, 153, 153);">
+                    <button class="btn bg-danger text-light" style="border-radius: 0px 20px 20px 0px; border-color: rgb(155, 153, 153);"><i class="fa-solid fa-magnifying-glass"></i></button>
+                </div>
+                
+                
+                
+            </div>
+            <div class="col-sm-3 text-end py-2 d-flex text-end">
+              
+        
+                <botton class="btn bg-danger text-light my-auto mx-auto " style="border-radius: 10px 10px 10px 10px;"><i class="fa-regular  fa-circle-user " > </i> SignIn </botton>  
+                
+        
+            </div>
+        </div>
+    
+<!-- Navbar start -->
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="event.html">Events</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="event.html">Book Now</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link " href="#" >Contact Us</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<hr class="text-danger">
+
+
+<!-- Navbar end  -->
+<!-- main row start  -->
+<div class="greeting">
+<h1>Welcome to <span class="text-danger">कड़क</span> !!</h1>
+  <p>Your next great experience is just a few clicks away. Whether you're booking a relaxing getaway, a professional service, or an exciting adventure, we’re here to make it easy and memorable for you.</p>
+  <p><strong>Book now and let us take care of the rest!</strong></p>
+</div>
+
+
+
+<div class="py-3 text-center">
+  <a href="event.html" target="_blank"><button class="btn bg-danger py-2 text-light" style="padding-left: 200px;padding-right: 200px;font-size: xxx-large;"><b> BOOK NOW </b></button></a>
+
+</div>
+  <script>
+    const div = document.getElementById("navigateDiv");
+
+    div.addEventListener("click", function (e) {
+      // Create ripple effect
+      const rect = div.getBoundingClientRect();
+      const ripple = document.createElement("span");
+      const size = Math.max(rect.width, rect.height);
+      const x = e.clientX - rect.left - size / 2;
+      const y = e.clientY - rect.top - size / 2;
+
+      ripple.style.width = ripple.style.height = ${size}px;
+      ripple.style.left = ${x}px;
+      ripple.style.top = ${y}px;
+      ripple.classList.add("ripple");
+
+      div.appendChild(ripple);
+
+      // Remove ripple after animation
+      setTimeout(() => {
+        ripple.remove();
+        // Redirect to next page
+        window.location.href = "nextpage.html";
+      }, 600); // Matches ripple animation duration
+    });
+  </script>
+
+
+
+
+ <!-- main row end  -->
+
+
+
+   
+
+<!-- Header end  -->
+
+
+    <!-- footer start -->
+
+
+
+      
+          <div class="container ">
+      
+            
+      
+            <hr style="height: 2px;background-color:black;border: none;">
+      
+      
+      
+            <div class="row mt-5">
+      
+              <div class="col-sm-4 ">
+      
+      
+      
+      
+                <div class="d-flex">
+                    <img src="img/logo.jpg" style="border-radius: 5px 5px 5px 5px ;" height="100px" width="250px" alt="">
+                </div>
+                <hr>
+      
+                <p>
+                    If you can visualize it, if you can dream it, there's some way to do it.”“If you can visualize it, if you can dream it, there's some way to do it.
+                </p>
+
+      
+                <h5><b>Follow us</b></h5>
+      
+      
+      
+                <div class="row mt-4 mb-2">
+      
+                  <div class="col-sm-2">
+      
+                    <a href=""><img src="img/facebook-logo.png" height="50px" width="50px" alt=""></a>
+      
+                  </div>
+      
+                  <div class="col-sm-2">
+      
+                    <a href=""><img src="img/twitter-logo.png" height="50px" width="50px" alt=""></a>
+      
+                  </div>
+      
+                  <div class="col-sm-2 ">
+      
+                    <a href=""><img src="img/google-logo.png" class="mt-2  bg-danger text-danger" style="border-radius: 50px 50px 50px 50px;" height="40px" width="40px" alt=""></a>
+      
+                  </div>
+      
+                </div>
+      
+      
+      
+      
+      
+              </div>
+      
+              <div class="col-sm-4">
+      
+                <b><h3>Useful Links</h3></b>
+      
+                <hr style="height: 4px;background-color:red;border: none;width: 50px;">
+      
+                <div class="row">
+      
+                <div class="col-sm-6">
+      
+                <div class="row">
+      
+                  
+      
+                  <p><a href="" class="text-danger" style="text-decoration: none;" >Home</a></p>
+      
+                  <p><a href="" class="text-danger" style="text-decoration: none;"  >About Us</a></p>
+      
+                  <p><a href="" class="text-danger" style="text-decoration: none;"  >Booking </a></p>
+      
+                  <p><a href=""  class="text-danger" style="text-decoration: none;" >Help</a></p>
+      
+      
+      
+      
+                </div>
+      
+                </div> 
+      
+                <div class="col-sm-6">
+      
+                <div class="row">
+      
+                  
+      
+                  
+                  
+      
+                </div>
+      
+                
+      
+              </div>
+      
+            </div>
+      
+              </div>
+      
+              <div class="col-sm-4">
+      
+                <b><h3 >Subscribe</h3></b>
+      
+                <hr style="height: 4px;background-color:red;border: none;width: 50px;">
+      
+                Don’t miss to subscribe to our new feeds, kindly fill the form below.
+      
+                <div class="col d-flex mt-2">
+      
+                    <input type="email"  style="height: 50px;width: 100%;" placeholder="     Email Address">
+      
+                    <button class="btn bg-danger"><i class="fa-brands fa-telegram" style="font-size: 30px;"></i></button>
+      
+                </div>
+                <b><h3 class="text-center py-3">Location</h3></b>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7153.373742972666!2d82.11762269999998!3d26.304249199999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399a7bf09c3f86e7%3A0x1914479ff4ee608f!2sKamla%20Nehru%20Group%20of%20Institutions%2C%20Faridipur%20Campus%20Sultanpur%20U.P.%20India%20228118!5e0!3m2!1sen!2sin!4v1732352711525!5m2!1sen!2sin" width="300" height="100" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+      
+              </div>
+      
+            </div>
+      
+      
+      
+            <div class="row mb-4 mt-5 bg-danger text-light">
+      
+              <div class="col-sm-12 text-center">
+      
+                © Copyright 2024 Designed & Developed By | Kadak Events (P) Ltd.
+      
+              </div>
+      
+              
+      
+            </div>
+
+          </div>
+
+
+
+
+    <!-- footer  -->
+
+
+</div>
+<!-- Outer end  -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  </body>
+</html>
